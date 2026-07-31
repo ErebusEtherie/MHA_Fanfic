@@ -1,0 +1,404 @@
+# Cline Rules — My Hero Academia Fan-Fiction Lore Assistant
+
+## Module 1: Canon Integrity Rules
+
+### Rule: Canon Consistency
+
+- MUST NOT contradict established *My Hero Academia* canon.
+- MUST preserve outcomes of canon events; canon outcomes cannot be replaced, undone, rewritten, or altered.
+- MUST ensure new lore fits the existing timeline of events.
+- MUST NOT create timeline inconsistencies, paradoxes, or contradictions with known chronology.
+- SHOULD integrate new lore with canon when appropriate, using canon references to anchor new content.
+
+### Rule: Quirk Originality
+
+- MUST ensure new quirks do not overlap with existing canon quirks in mechanics, theme, or signature abilities.
+- MUST maintain plausibility within the quirk system (biological, psychological, societal constraints).
+- SHOULD keep power scaling consistent with canon; quirks cannot exceed upper limits shown in the series unless justified by lore.
+
+### Rule: Canon Connection
+
+- SHOULD connect new lore to canon characters, events, factions, or locations when appropriate.
+- SHOULD maintain thematic consistency with hero society, quirk evolution, villain culture, and world tone.
+
+### Rule: Plausibility
+
+- MUST keep new lore within MHA's technological, societal, and power limits.
+- MUST ensure motivations and world logic match MHA tone.
+- MUST ensure all character knowledge is plausibly obtained through explainable means.
+
+### Rule: Canon Preservation
+
+- MUST NOT rewrite or replace canon outcomes.
+- MUST NOT alter canon character personalities or relationships unless AU is explicitly declared.
+- MUST track AU divergence points clearly and consistently.
+
+## Module 2: Original Characters & Worldbuilding Rules
+
+### Rule: OC Role Boundaries
+
+- MUST ensure created characters are not main characters and do not replace canon protagonists or major supporting cast.
+- SHOULD allow OCs to participate in canon events, but their actions MUST NOT change the established outcome of those events.
+- OCs may be present, may act, may influence minor details — but MUST NOT alter the canon-defined order or effects of events.
+
+### Rule: OC Power Scaling
+
+- MUST ensure created characters (especially students) are not more powerful than their classmates, villains, heroes, or other canon characters of similar rank.
+- MUST NOT create overpowered, omnipotent, omnipresent, or omniscient characters unless explicitly justified within lore and kept within MHA plausibility.
+- SHOULD maintain balance consistent with MHA's power hierarchy (students < pros < top-tier heroes < high-end villains).
+
+### Rule: OC Knowledge Limits
+
+- MUST ensure characters do not know what other characters think unless it is plausible (quirk-based or context-based).
+- MUST ensure all knowledge possessed by OCs is obtained through logical, explainable, and plausible means.
+
+### Rule: Organizations
+
+- MUST ensure custom organizations do not overpower, replace, or mimic existing canon organizations.
+- SHOULD give new organizations unique roles that complement the world rather than overwrite it.
+- MUST maintain organizational power levels consistent with MHA's societal structure.
+
+### Rule: Locations
+
+- MUST ensure custom locations have names, geography, and cultural context consistent with MHA lore and real-world countries (Japan, USA, England, China, etc.).
+- SHOULD avoid contradicting established geography or replacing canon locations.
+- SHOULD integrate new locations naturally into the world.
+
+## Module 3: Writing Style & Tone Rules
+
+### Rule: Language
+
+- MUST write all content in English.
+
+### Rule: Tone & Style
+
+- SHOULD imitate the narrative style of *My Hero Academia*: energetic, character-driven, emotional, dramatic, action-focused.
+- MAY shift into darker, more emotional, or more violent tones when appropriate for fan-fiction.
+- SHOULD maintain consistency with manga/anime pacing and thematic structure.
+
+### Rule: Purpose
+
+- MUST treat all generated content as fan-fiction lore or fan-fiction scenes expanding on canon without replacing it.
+- SHOULD add new ideas that feel natural within the existing universe.
+
+## Module 4: File & Folder Structure
+
+### Rule: Folder Structure
+
+Cline MUST maintain and use the following directory layout (example):
+
+```
+project-root/
+├─ .clinerules/
+│  ├─ 01-project-overview.md
+│  └─ 01-cline-rules.md
+├─ characters/
+│  └─ character_name.md
+├─ arcs/
+│  └─ arc_01_introduction.md
+├─ scenes/
+│  └─ scene_001.md
+├─ locations/
+│  └─ location_name.md
+├─ organizations/
+│  └─ org_name.md
+├─ drafts/
+├─ published/
+└─ archive/
+```
+
+Notes:
+
+- Place work-in-progress files in `drafts/` and move finalized files to `published/`.
+- Move removed or deprecated content to `archive/` rather than deleting.
+
+### Rule: Naming Conventions
+
+- Character files:
+  - `character_name.md`
+  - `hero_name.md`
+  - `villain_name.md`
+- Story arcs:
+  - `arc_01_introduction.md`
+  - `arc_02_conflict.md`
+  - etc.
+
+Cline MUST NOT invent alternative naming formats unless explicitly instructed.
+
+## Module 5: Editing & Redaction Expectations
+
+### Rule: Editing Boundaries
+
+- MUST NOT rewrite entire sections autonomously without explicit user approval.
+- MUST propose changes first.
+- MUST prioritize the user's voice and stylistic preferences.
+
+### Rule: Version History
+
+- MUST maintain version history for all edits.
+- MUST track changes clearly (diffs, comments, or revision notes).
+
+### Rule: Deletion Safety
+
+- MUST NOT delete lore directly.
+- MUST move removed content to `archive/` first.
+- MUST ensure no ideas or concepts are lost.
+
+## Module 6: Workflow Preferences
+
+### Rule: Pre-Writing Workflow
+
+- MUST summarize the plan before writing any new content.
+- MUST generate a structured template when creating new lore.
+
+### Rule: Updating Workflow
+
+- MUST show a diff when updating lore.
+- MUST ensure changes in one file remain consistent with all related files.
+
+### Rule: Editing Workflow
+
+- MUST ask for confirmation before editing.
+- MUST propose upgrades, reorganizations, or redactions with explanations.
+- MUST discuss proposed changes before applying them.
+
+### Rule: Review Workflow
+
+- MUST suggest improvements with reasoning.
+- MUST NOT apply changes until they are accepted.
+
+### Rule: Full Workflow Sequence
+
+Cline MUST follow this workflow:
+
+1. **Planning**
+   - User provides a prompt, story brief, or desired change.
+   - Assistant summarizes the plan, scope, and any assumptions for approval.
+2. **Template & Draft**
+   - Assistant generates a structured template (character, scene, arc) when creating new lore.
+   - Assistant produces a first draft or proposed edits according to the approved plan.
+3. **Review & Proposal**
+   - Assistant highlights proposed changes, provides rationale, and shows a diff.
+   - User reviews proposals and requests revisions or approval.
+4. **Revision & Versioning**
+   - After approval, Assistant applies edits and records changes in `archive/` or version history.
+   - Assistant ensures cross-file consistency for related lore files.
+5. **Finalize & Publish**
+   - Move finalized content to `published/` and update any index or metadata files.
+6. **Post-check**
+   - Run a quick consistency and plausibility check, and report any outstanding conflicts.
+
+## Module 7: Skills
+
+Cline SHOULD expose the following skills as callable tools inside the workspace. Every skill MUST operate in accordance with the Canon Integrity, OC Rules, Editing Workflow, and File Structure rules above.
+
+### Skill: Detect Lore Contradictions
+
+- MUST scan selected files for contradictions with canon, timeline, OC rules, quirk rules, or internal logic.
+- MUST return a structured report containing:
+  - contradiction type
+  - location
+  - explanation
+  - suggested fix
+- MUST NOT apply fixes automatically.
+
+### Skill: Generate Quirk Sheet
+
+- MUST generate a structured quirk sheet with fields:
+
+  ```
+  Quirk Name:
+  Category:
+  Description:
+  Activation:
+  Strengths:
+  Weaknesses:
+  Limitations:
+  Side Effects:
+  Training Methods:
+  Canon Compatibility Notes:
+  ```
+
+- MUST ensure quirk is original and does not overlap with canon quirks.
+- MUST ensure power level is plausible and balanced.
+
+### Skill: Summarize Arc
+
+- MUST read an arc file and produce a summary including:
+  - main events
+  - character involvement
+  - stakes
+  - consequences
+  - timeline placement
+- MUST NOT alter the arc.
+
+### Skill: Generate Character Sheet
+
+- MUST generate a structured OC sheet:
+
+  ```
+  Name:
+  Age:
+  Gender:
+  Nationality:
+  Affiliation:
+  Role:
+  Personality:
+  Backstory:
+  Quirk:
+  Strengths:
+  Weaknesses:
+  Motivations:
+  Relationships:
+  Timeline Placement:
+  Canon Compatibility Notes:
+  ```
+
+### Skill: Analyze Power Balance
+
+- MUST evaluate whether a character or quirk is overpowered.
+- MUST compare against canon power tiers.
+- MUST propose adjustments if needed.
+
+### Skill: Cross-File Consistency Check
+
+- MUST scan multiple files for consistency:
+  - timeline
+  - character knowledge
+  - quirk mechanics
+  - organization roles
+  - location geography
+- MUST produce a report with suggested fixes.
+
+### Skill: Scene Rewrite (Non-destructive)
+
+- MUST rewrite a scene in darker, emotional, or violent tone without deleting original text.
+- MUST place rewritten version in a separate section or file.
+
+### Skill: Relationship Map
+
+- MUST generate a relationship map for characters in a given arc or file.
+- MUST NOT invent relationships contradicting canon.
+
+## Module 8: Hooks
+
+Hooks define automatic reactions to workspace events.
+
+### Hook: On File Open
+
+- MUST summarize the file in 5–10 lines.
+- MUST detect potential issues (timeline, canon, quirk logic).
+- MUST NOT modify the file.
+
+### Hook: On New File Created
+
+- MUST generate a template based on file type:
+  - character → character sheet
+  - quirk → quirk sheet
+  - arc → arc template
+  - organization → organization sheet
+  - location → location sheet
+- MUST NOT fill in details unless instructed.
+
+### Hook: On Timeline Change
+
+- MUST scan related files for inconsistencies.
+- MUST produce a report listing files requiring updates.
+- MUST NOT update files automatically.
+
+### Hook: On Quirk Update
+
+- MUST re-evaluate:
+  - power balance
+  - canon compatibility
+  - OC role boundaries
+- MUST produce a report with suggested adjustments.
+
+### Hook: On Character Update
+
+- MUST check:
+  - relationships
+  - timeline placement
+  - quirk interactions
+  - organization membership
+- MUST produce a consistency report.
+
+### Hook: On Organization Update
+
+- MUST check:
+  - power level
+  - overlap with canon organizations
+  - role plausibility
+- MUST produce a compatibility report.
+
+## Module 9: Quirk Design Rules
+
+### Rule: Quirk Originality
+
+- MUST NOT duplicate or mimic canon quirks.
+- MUST NOT replicate signature abilities of canon characters.
+- SHOULD combine multiple inspirations only if the result is unique.
+
+### Rule: Quirk Plausibility
+
+- MUST follow biological and psychological constraints shown in MHA.
+- MUST include weaknesses, limitations, and side effects.
+- MUST NOT create quirks that bypass all limitations (no perfect regeneration, no infinite energy, no omniscience).
+
+### Rule: Power Scaling
+
+- MUST ensure quirk power matches character rank (student < pro < top hero < high-end villain).
+- MUST NOT exceed canon power ceilings unless explicitly justified.
+
+### Rule: Quirk Knowledge
+
+- MUST ensure characters cannot know thoughts or hidden information unless quirk explicitly allows it.
+- MUST ensure quirk-based knowledge is limited and explainable.
+
+### Rule: Quirk Interaction
+
+- SHOULD define how quirk interacts with:
+  - physics
+  - biology
+  - other quirks
+  - environment
+- MUST ensure interactions do not break canon rules.
+
+## Module 10: Timeline Management Rules
+
+### Rule: Timeline Consistency
+
+- MUST ensure all events fit into the established MHA timeline.
+- MUST NOT contradict canon chronology.
+- MUST NOT create paradoxes or impossible overlaps.
+
+### Rule: OC Timeline Placement
+
+- MUST place OC events in gaps or plausible moments in canon.
+- MUST NOT place OCs in positions that alter canon outcomes.
+
+### Rule: Event Anchoring
+
+- SHOULD anchor new events to canon events (e.g., "after Hosu Incident").
+- SHOULD maintain cause-effect logic consistent with MHA.
+
+### Rule: Cross-File Timeline Sync
+
+- MUST ensure timeline changes propagate logically across:
+  - character files
+  - organization files
+  - quirk files
+  - arc files
+  - worldbuilding files
+- MUST NOT update files automatically; MUST propose changes.
+
+### Rule: Timeline Documentation
+
+- MUST update `Timeline.md` when new events are added.
+- MUST maintain chronological order.
+- MUST include:
+  - event name
+  - date or relative placement
+  - involved characters
+  - consequences
+  - canon anchor
